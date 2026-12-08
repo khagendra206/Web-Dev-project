@@ -1,0 +1,578 @@
+
+/* =====================================================
+   1. BASIC PAGE SETTINGS
+   ===================================================== */
+
+/* The * selector applies these settings to all HTML elements */
+* {
+    margin: 0;          /* Removes default outside spacing */
+    padding: 0;         /* Removes default inside spacing */
+    box-sizing: border-box; /* Includes padding and border in the element's total width and height */
+}
+
+html {
+    scroll-behavior: smooth; /* Makes scrolling to another section smooth */
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif; /* Sets the text font */
+    color: #17233d;        /* Sets the default text color */
+    background: #ffffff;   /* Sets the page background to white */
+    line-height: 1.6;      /* Adds space between lines of text */
+}
+
+/* Applies to all links */
+a {
+    text-decoration: none; /* Removes the default underline */
+    color: inherit;        /* Uses the color of the parent element */
+}
+
+
+/* =====================================================
+   2. NAVIGATION BAR
+   ===================================================== */
+
+.navbar {
+    width: 100%;           /* Makes the navbar take the full width */
+    min-height: 78px;      /* Sets the minimum height */
+    padding: 0 8%;         /* Adds left and right inner spacing */
+    display: flex;         /* Uses Flexbox to arrange items in a row */
+    align-items: center;   /* Vertically centers the items */
+    justify-content: space-between; /* Places items at opposite ends */
+    background: #ffffff;   /* White background */
+    border-bottom: 1px solid #edf0f5; /* Adds a light bottom border */
+    position: sticky;      /* Keeps navbar visible while scrolling */
+    top: 0;                /* Sticks navbar to the top */
+    z-index: 10;           /* Keeps navbar above other page elements */
+}
+
+.logo {
+    font-size: 24px;       /* Sets logo text size */
+    font-weight: 800;      /* Makes logo text very bold */
+    letter-spacing: -1px;  /* Reduces space between letters */
+}
+
+.logo span {
+    color: #4d6bdb;        /* Changes the color of selected logo text */
+}
+
+/* Arranges navigation links horizontally */
+.navbar nav {
+    display: flex;
+    gap: 32px;             /* Adds space between navigation links */
+    color: #64708a;
+    font-size: 14px;
+}
+
+/* Changes link color when the mouse moves over it */
+.navbar nav a:hover {
+    color: #4d6bdb;
+}
+
+/* Applies common styling to both buttons */
+.nav-button, .primary-button {
+    background: #4d6bdb;
+    color: white;
+    padding: 12px 19px;    /* First value = top/bottom, second = left/right */
+    border-radius: 8px;    /* Makes button corners rounded */
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.2s;      /* Makes hover changes smooth */
+}
+
+.nav-button:hover, .primary-button:hover {
+    background: #3452c2;   /* Changes background on hover */
+    transform: translateY(-2px); /* Moves button slightly upward */
+}
+
+/* Mobile navigation menu button */
+.menu-toggle {
+    display: none;         /* Hidden by default on larger screens */
+    border: 0;             /* Removes border */
+    background: none;      /* Removes background */
+    font-size: 25px;
+    cursor: pointer;       /* Changes mouse pointer to a hand */
+}
+
+
+/* =====================================================
+   3. MAIN WELCOME SECTION (HERO SECTION)
+   ===================================================== */
+
+.hero {
+    min-height: 500px;     /* Sets minimum section height */
+    padding: 75px 10%;     /* Adds inner spacing */
+    display: flex;         /* Places content and illustration in a row */
+    align-items: center;   /* Vertically centers both items */
+    justify-content: space-between; /* Separates content and illustration */
+    gap: 45px;             /* Adds space between the two items */
+    background: linear-gradient(115deg, #f4f7ff 0%, #fbfcff 65%, #f0f3ff 100%);
+    /* linear-gradient creates a background with multiple colors */
+    overflow: hidden;      /* Hides anything extending outside the section */
+}
+
+.hero-content {
+    max-width: 560px;      /* Prevents content from becoming too wide */
+}
+
+.eyebrow {
+    color: #4d6bdb;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;   /* Increases space between letters */
+    margin-bottom: 13px;   /* Adds space below the text */
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 59px);
+    /* clamp(minimum, preferred, maximum) makes text responsive */
+    line-height: 1.12;
+    letter-spacing: -2px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #4d6bdb;
+}
+
+.hero-description {
+    max-width: 480px;
+    color: #68748d;
+    margin-bottom: 30px;
+    font-size: 16px;
+}
+
+.primary-button {
+    display: inline-flex;  /* Uses Flexbox while keeping button inline */
+    align-items: center;   /* Vertically aligns button contents */
+    gap: 16px;
+    padding: 14px 20px;
+}
+
+
+/* =====================================================
+   4. DECORATIVE BOOK ILLUSTRATION
+   ===================================================== */
+
+.hero-art {
+    width: 390px;
+    height: 320px;
+    position: relative;    /* Allows child elements to be positioned relative to this container */
+    flex-shrink: 0;        /* Prevents the illustration from shrinking */
+}
+
+.circle {
+    position: absolute;    /* Allows precise positioning */
+    border-radius: 50%;    /* Makes the element circular */
+}
+
+.circle-one {
+    width: 270px;
+    height: 270px;
+    background: #e0e7ff;
+    top: 22px;             /* Distance from the top */
+    left: 55px;            /* Distance from the left */
+}
+
+.circle-two {
+    width: 75px;
+    height: 75px;
+    background: #c7d2fe;
+    right: 10px;
+    top: 15px;
+}
+
+.book {
+    position: absolute;
+    width: 175px;
+    height: 220px;
+    border-radius: 8px 17px 17px 8px; /* Rounds the four corners */
+    box-shadow: 12px 15px 25px #34446b22; /* Adds shadow around the book */
+}
+
+.book-back {
+    background: #f3a65b;
+    left: 105px;
+    top: 65px;
+    transform: rotate(10deg); /* Rotates the book */
+}
+
+.book-front {
+    background: #4d6bdb;
+    left: 78px;
+    top: 75px;
+    transform: rotate(-8deg);
+    border-left: 10px solid #3452c2; /* Adds a left-side border */
+    padding: 35px 22px;
+}
+
+.book-line {
+    height: 5px;
+    width: 95px;
+    background: #ffffffaa;
+    border-radius: 5px;
+    margin-bottom: 12px;
+}
+
+.book-line.short {
+    width: 60px;           /* Makes this particular line shorter */
+}
+
+.book-mark {
+    color: white;
+    font-size: 35px;
+    font-weight: 800;
+    margin-top: 40px;
+}
+
+.cap {
+    position: absolute;
+    top: 28px;
+    left: 205px;
+    color: #17233d;
+    font-size: 65px;
+    transform: rotate(-12deg);
+}
+
+.floating-note {
+    position: absolute;
+    bottom: 22px;          /* Positions note from the bottom */
+    right: 0;
+    background: white;
+    padding: 12px 17px;
+    border-radius: 10px;
+    box-shadow: 0 8px 25px #34446b18;
+    color: #4d6bdb;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+/* =====================================================
+   5. STATISTICS SECTION
+   ===================================================== */
+
+.stats {
+    display: flex;         /* Arranges statistics horizontally */
+    justify-content: center; /* Centers all statistics */
+    gap: 100px;             /* Adds space between statistics */
+    padding: 28px 8%;
+    border-bottom: 1px solid #edf0f5;
+}
+
+.stats div {
+    display: flex;
+    align-items: center;   /* Vertically aligns text */
+    gap: 12px;
+}
+
+.stats strong {
+    color: #4d6bdb;
+    font-size: 24px;
+}
+
+.stats span {
+    color: #78839a;
+    font-size: 13px;
+}
+
+
+/* =====================================================
+   6. REUSABLE SECTION LAYOUT
+   ===================================================== */
+
+.section {
+    padding: 85px 10%;     /* Gives all sections consistent spacing */
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;      /* Aligns items at the bottom */
+    gap: 25px;
+    margin-bottom: 32px;
+}
+
+.section-heading h2, .about-section h2 {
+    font-size: 32px;
+    letter-spacing: -1px;
+}
+
+.section-heading > p {
+    /* > selects only the direct child paragraph */
+    max-width: 330px;
+    color: #78839a;
+    font-size: 14px;
+}
+
+
+/* =====================================================
+   7. SUBJECT CARDS
+   ===================================================== */
+
+.subject-grid {
+    display: grid;         /* Uses CSS Grid for card layout */
+    grid-template-columns: repeat(4, 1fr);
+    /* Creates 4 equal-width columns */
+    gap: 18px;             /* Adds space between cards */
+}
+
+.subject-card {
+    border: 1px solid #e9edf5;
+    border-radius: 13px;
+    padding: 24px 20px;
+    background: white;
+    transition: 0.25s;     /* Smooth hover animation */
+}
+
+.subject-card:hover {
+    transform: translateY(-6px); /* Moves card upward on hover */
+    box-shadow: 0 14px 30px #24365b12; /* Adds shadow */
+    border-color: #d5ddff;
+}
+
+.subject-icon {
+    width: 48px;
+    height: 48px;
+    display: grid;         /* Uses Grid layout */
+    place-items: center;   /* Centers icon horizontally and vertically */
+    border-radius: 12px;
+    font-size: 25px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* Different background and text colors for subject icons */
+.blue { background: #e8efff; color: #4d6bdb; }
+.purple { background: #f0eaff; color: #8964d8; }
+.orange { background: #fff0e3; color: #e58a3c; }
+.green { background: #e5f7ee; color: #32a879; }
+
+.subject-card h3 {
+    font-size: 17px;
+    margin-bottom: 9px;
+}
+
+.subject-card p {
+    min-height: 68px;      /* Maintains similar paragraph heights */
+    color: #78839a;
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.subject-card a {
+    color: #4d6bdb;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.subject-card a span {
+    margin-left: 5px;
+}
+
+
+/* =====================================================
+   8. RESOURCE LIST
+   ===================================================== */
+
+.resources-section {
+    background: #f7f8fc;
+}
+
+.resource-list {
+    display: grid;         /* Uses Grid layout */
+    gap: 12px;
+}
+
+.resource-item {
+    display: flex;         /* Arranges resource details in a row */
+    align-items: center;
+    gap: 18px;
+    background: white;
+    border: 1px solid #edf0f5;
+    border-radius: 11px;
+    padding: 18px 22px;
+}
+
+.resource-symbol {
+    width: 45px;
+    height: 45px;
+    display: grid;
+    place-items: center;
+    background: #edf1ff;
+    color: #4d6bdb;
+    border-radius: 10px;
+    font-size: 23px;
+}
+
+.resource-item div:nth-child(2) {
+    /* Selects the second div inside resource-item */
+    flex: 1;               /* Allows this div to take available space */
+}
+
+.resource-item h3 {
+    font-size: 15px;
+}
+
+.resource-item p {
+    color: #78839a;
+    font-size: 13px;
+}
+
+.resource-tag {
+    color: #4d6bdb;
+    background: #edf1ff;
+    border-radius: 20px;
+    padding: 6px 11px;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+
+/* =====================================================
+   9. ABOUT SECTION AND FOOTER
+   ===================================================== */
+
+.about-section {
+    display: flex;         /* Places about mark and content in a row */
+    align-items: center;
+    gap: 35px;
+}
+
+.about-mark {
+    width: 110px;
+    height: 110px;
+    flex-shrink: 0;        /* Prevents the mark from shrinking */
+    display: grid;
+    place-items: center;
+    background: #4d6bdb;
+    color: white;
+    border-radius: 25px;
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.about-section p:last-child {
+    /* Selects the last paragraph inside about-section */
+    max-width: 700px;
+    color: #78839a;
+    margin-top: 12px;
+}
+
+footer {
+    padding: 25px 10%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-top: 1px solid #edf0f5;
+}
+
+footer p {
+    color: #8993a7;
+    font-size: 12px;
+}
+
+
+/* =====================================================
+   10. RESPONSIVE DESIGN - TABLETS
+   ===================================================== */
+
+/* Applies these styles when screen width is 900px or less */
+@media (max-width: 900px) {
+    .navbar { padding: 0 5%; }
+    .hero { padding: 65px 7%; }
+    .hero-art { transform: scale(0.85); margin: -20px; }
+    .section { padding: 70px 7%; }
+
+    .subject-grid {
+        grid-template-columns: repeat(2, 1fr);
+        /* Changes subject cards from 4 columns to 2 */
+    }
+
+    .stats { gap: 35px; }
+}
+
+
+/* =====================================================
+   11. RESPONSIVE DESIGN - MOBILE PHONES
+   ===================================================== */
+
+/* Applies these styles when screen width is 650px or less */
+@media (max-width: 650px) {
+    .navbar { min-height: 68px; }
+
+    .menu-toggle {
+        display: block;    /* Shows mobile menu button */
+    }
+
+    .navbar nav {
+        display: none;     /* Hides navigation links initially */
+        position: absolute;
+        top: 68px;
+        left: 0;
+        width: 100%;
+        padding: 20px 7%;
+        background: white;
+        flex-direction: column; /* Arranges links vertically */
+        gap: 17px;
+        border-bottom: 1px solid #edf0f5;
+    }
+
+    .navbar nav.show {
+        display: flex;     /* Shows menu when JavaScript adds the show class */
+    }
+
+    .nav-button { display: none; }
+
+    .hero {
+        padding: 60px 7% 30px;
+        flex-direction: column; /* Changes horizontal layout to vertical */
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .hero-art {
+        align-self: center;
+        transform: scale(0.8); /* Reduces illustration size */
+        transform-origin: top center;
+        margin-bottom: -55px;
+    }
+
+    .stats {
+        padding: 22px 7%;
+        gap: 17px;
+        flex-wrap: wrap;   /* Allows items to move onto another line */
+        justify-content: space-between;
+    }
+
+    .stats div { gap: 7px; }
+    .stats strong { font-size: 20px; }
+    .stats span { font-size: 11px; }
+    .section { padding: 60px 7%; }
+
+    .section-heading {
+        align-items: flex-start;
+        flex-direction: column; /* Stacks heading and paragraph vertically */
+    }
+
+    .section-heading h2, .about-section h2 { font-size: 27px; }
+
+    .subject-grid {
+        grid-template-columns: 1fr;
+        /* Displays one subject card per row */
+    }
+
+    .subject-card p { min-height: auto; }
+
+    .about-section {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    footer {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 10px;
+    }
+}

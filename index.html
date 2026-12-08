@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LearnSpace | Academic Learning Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Top navigation -->
+    <header class="navbar">
+        <a class="logo" href="#home">Learn<span>Space</span></a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+
+        <nav id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#subjects">Subjects</a>
+            <a href="#resources">Resources</a>
+            <a href="#about">About</a>
+        </nav>
+        <a class="nav-button" href="#resources">Explore Resources</a>
+    </header>
+
+    <main>
+        <!-- Welcome / hero section -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">A PLACE TO LEARN AND GROW</p>
+                <h1>Make learning<br><span>simple and meaningful.</span></h1>
+                <p class="hero-description">
+                    Discover useful study materials, explore different subjects,
+                    and build your knowledge one step at a time.
+                </p>
+                <a class="primary-button" href="#subjects">Start Exploring <span>→</span></a>
+            </div>
+            <div class="hero-art" aria-label="Illustration of books and a graduation cap">
+                <div class="circle circle-one"></div>
+                <div class="circle circle-two"></div>
+                <div class="book book-back"></div>
+                <div class="book book-front">
+                    <div class="book-line"></div>
+                    <div class="book-line short"></div>
+                    <div class="book-mark">LS</div>
+                </div>
+                <div class="cap">◆</div>
+                <div class="floating-note">Keep learning ✦</div>
+            </div>
+        </section>
+
+        <!-- Short statistics -->
+        <section class="stats" aria-label="Website highlights">
+            <div><strong>04</strong><span>Learning areas</span></div>
+            <div><strong>12+</strong><span>Study resources</span></div>
+            <div><strong>100%</strong><span>Learning focused</span></div>
+        </section>
+
+        <!-- Subject cards -->
+        <section class="section" id="subjects">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">EXPLORE YOUR INTERESTS</p>
+                    <h2>Popular subjects</h2>
+                </div>
+                <p>Choose a subject and take the next step in your learning journey.</p>
+            </div>
+
+            <div class="subject-grid">
+                <article class="subject-card">
+                    <div class="subject-icon blue">⌘</div>
+                    <h3>Computer Science</h3>
+                    <p>Learn about computers, software, and the technology around us.</p>
+                    <a href="#resources">Explore subject <span>→</span></a>
+                </article>
+                <article class="subject-card">
+                    <div class="subject-icon purple">∑</div>
+                    <h3>Mathematics</h3>
+                    <p>Improve your logical thinking and solve problems with confidence.</p>
+                    <a href="#resources">Explore subject <span>→</span></a>
+                </article>
+                <article class="subject-card">
+                    <div class="subject-icon orange">✎</div>
+                    <h3>English</h3>
+                    <p>Build your reading, writing, and communication skills.</p>
+                    <a href="#resources">Explore subject <span>→</span></a>
+                </article>
+                <article class="subject-card">
+                    <div class="subject-icon green">◉</div>
+                    <h3>Science</h3>
+                    <p>Understand the world through ideas, facts, and discoveries.</p>
+                    <a href="#resources">Explore subject <span>→</span></a>
+                </article>
+            </div>
+        </section>
+
+        <!-- Learning resources -->
+        <section class="resources-section" id="resources">
+            <div class="section">
+                <div class="section-heading">
+                    <div>
+                        <p class="eyebrow">STUDY SMARTER</p>
+                        <h2>Helpful learning resources</h2>
+                    </div>
+                    <p>Simple resources to support your everyday study routine.</p>
+                </div>
+
+                <div class="resource-list">
+                    <article class="resource-item">
+                        <div class="resource-symbol">▤</div>
+                        <div><h3>Study Notes</h3><p>Short notes to help you revise important topics.</p></div>
+                        <span class="resource-tag">READ</span>
+                    </article>
+                    <article class="resource-item">
+                        <div class="resource-symbol">▣</div>
+                        <div><h3>Practice Exercises</h3><p>Try questions and strengthen your understanding.</p></div>
+                        <span class="resource-tag">PRACTISE</span>
+                    </article>
+                    <article class="resource-item">
+                        <div class="resource-symbol">◷</div>
+                        <div><h3>Study Planner</h3><p>Organise your tasks and make time for learning.</p></div>
+                        <span class="resource-tag">PLAN</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- About section -->
+        <section class="about-section section" id="about">
+            <div class="about-mark">LS</div>
+            <div>
+                <p class="eyebrow">ABOUT LEARNSPACE</p>
+                <h2>Learning is a journey, not a race.</h2>
+                <p>LearnSpace is a simple academic website designed to help students find learning topics and study resources in one place. Its goal is to make learning organised, friendly, and easy to access.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <a class="logo" href="#home">Learn<span>Space</span></a>
+        <p>© <span id="year"></span> LearnSpace. Keep learning, keep growing.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
