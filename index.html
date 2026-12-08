@@ -1,145 +1,204 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LearnSpace | Academic Learning Hub</title>
-    <link rel="stylesheet" href="style.css">
+    <title>LearnSpace - Your Learning Journey</title>
+    <link rel="stylesheet" href="hlo.css">
 </head>
 <body>
-    <!-- Top navigation -->
-    <header class="navbar">
-        <a class="logo" href="#home">Learn<span>Space</span></a>
 
-        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
 
-        <nav id="navLinks">
-            <a href="#home">Home</a>
-            <a href="#subjects">Subjects</a>
-            <a href="#resources">Resources</a>
-            <a href="#about">About</a>
+            <!-- Website Logo -->
+            <a href="#" class="logo">Learn<span>Space</span></a>
+
+            <button class="menu-toggle" id="menuToggle">Menu</button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#subjects">Subjects</a></li>
+                <li><a href="#resources">Resources</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+
         </nav>
-        <a class="nav-button" href="#resources">Explore Resources</a>
     </header>
 
-    <main>
-        <!-- Welcome / hero section -->
-        <section class="hero" id="home">
-            <div class="hero-content">
-                <p class="eyebrow">A PLACE TO LEARN AND GROW</p>
-                <h1>Make learning<br><span>simple and meaningful.</span></h1>
-                <p class="hero-description">
-                    Discover useful study materials, explore different subjects,
-                    and build your knowledge one step at a time.
-                </p>
-                <a class="primary-button" href="#subjects">Start Exploring <span>→</span></a>
-            </div>
-            <div class="hero-art" aria-label="Illustration of books and a graduation cap">
-                <div class="circle circle-one"></div>
-                <div class="circle circle-two"></div>
-                <div class="book book-back"></div>
-                <div class="book book-front">
-                    <div class="book-line"></div>
-                    <div class="book-line short"></div>
-                    <div class="book-mark">LS</div>
-                </div>
-                <div class="cap">◆</div>
-                <div class="floating-note">Keep learning ✦</div>
-            </div>
-        </section>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
 
-        <!-- Short statistics -->
-        <section class="stats" aria-label="Website highlights">
-            <div><strong>04</strong><span>Learning areas</span></div>
-            <div><strong>12+</strong><span>Study resources</span></div>
-            <div><strong>100%</strong><span>Learning focused</span></div>
-        </section>
+        <div class="hero-content">
+            <h1>Learn Without Limits</h1>
+            <p>
+                Explore new subjects, discover useful resources,
+                and take the next step in your learning journey.
+            </p>
+            <a href="#subjects" class="primary-button">Start Exploring</a>
+        </div>
 
-        <!-- Subject cards -->
-        <section class="section" id="subjects">
-            <div class="section-heading">
-                <div>
-                    <p class="eyebrow">EXPLORE YOUR INTERESTS</p>
-                    <h2>Popular subjects</h2>
-                </div>
-                <p>Choose a subject and take the next step in your learning journey.</p>
-            </div>
+        <!-- Hero Image -->
+        <div class="hero-art">
+            <img src="images/books.jpg" alt="Learning illustration">
+        </div>
 
-            <div class="subject-grid">
-                <article class="subject-card">
-                    <div class="subject-icon blue">⌘</div>
-                    <h3>Computer Science</h3>
-                    <p>Learn about computers, software, and the technology around us.</p>
-                    <a href="#resources">Explore subject <span>→</span></a>
-                </article>
-                <article class="subject-card">
-                    <div class="subject-icon purple">∑</div>
-                    <h3>Mathematics</h3>
-                    <p>Improve your logical thinking and solve problems with confidence.</p>
-                    <a href="#resources">Explore subject <span>→</span></a>
-                </article>
-                <article class="subject-card">
-                    <div class="subject-icon orange">✎</div>
-                    <h3>English</h3>
-                    <p>Build your reading, writing, and communication skills.</p>
-                    <a href="#resources">Explore subject <span>→</span></a>
-                </article>
-                <article class="subject-card">
-                    <div class="subject-icon green">◉</div>
-                    <h3>Science</h3>
-                    <p>Understand the world through ideas, facts, and discoveries.</p>
-                    <a href="#resources">Explore subject <span>→</span></a>
-                </article>
-            </div>
-        </section>
+    </section>
 
-        <!-- Learning resources -->
-        <section class="resources-section" id="resources">
-            <div class="section">
-                <div class="section-heading">
-                    <div>
-                        <p class="eyebrow">STUDY SMARTER</p>
-                        <h2>Helpful learning resources</h2>
-                    </div>
-                    <p>Simple resources to support your everyday study routine.</p>
+    <!-- Statistics Section -->
+    <section class="stats">
+
+        <div class="stat-box">
+            <h2>500+</h2>
+            <p>Learning Resources</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>20+</h2>
+            <p>Subjects</p>
+        </div>
+
+        <div class="stat-box">
+            <h2>1000+</h2>
+            <p>Students</p>
+        </div>
+
+    </section>
+
+    <!-- Subjects Section -->
+    <section class="subjects section" id="subjects">
+
+        <div class="section-heading">
+            <h2>Explore Subjects</h2>
+            <p>Discover different subjects and improve your knowledge.</p>
+        </div>
+
+        <div class="subject-container">
+
+            <!-- Programming -->
+            <div class="subject-card">
+                <div class="subject-icon">
+                    <img src="images/subjects.png" alt="Programming icon">
                 </div>
 
-                <div class="resource-list">
-                    <article class="resource-item">
-                        <div class="resource-symbol">▤</div>
-                        <div><h3>Study Notes</h3><p>Short notes to help you revise important topics.</p></div>
-                        <span class="resource-tag">READ</span>
-                    </article>
-                    <article class="resource-item">
-                        <div class="resource-symbol">▣</div>
-                        <div><h3>Practice Exercises</h3><p>Try questions and strengthen your understanding.</p></div>
-                        <span class="resource-tag">PRACTISE</span>
-                    </article>
-                    <article class="resource-item">
-                        <div class="resource-symbol">◷</div>
-                        <div><h3>Study Planner</h3><p>Organise your tasks and make time for learning.</p></div>
-                        <span class="resource-tag">PLAN</span>
-                    </article>
+                <h3>Programming</h3>
+                <p>Learn programming concepts and develop coding skills.</p>
+                <a href="#resources">Explore subject</a>
+            </div>
+
+            <!-- Mathematics -->
+            <div class="subject-card">
+                <div class="subject-icon">
+                    <img src="images/mathematics.png" alt="Mathematics icon">
                 </div>
-            </div>
-        </section>
 
-        <!-- About section -->
-        <section class="about-section section" id="about">
-            <div class="about-mark">LS</div>
-            <div>
-                <p class="eyebrow">ABOUT LEARNSPACE</p>
-                <h2>Learning is a journey, not a race.</h2>
-                <p>LearnSpace is a simple academic website designed to help students find learning topics and study resources in one place. Its goal is to make learning organised, friendly, and easy to access.</p>
+                <h3>Mathematics</h3>
+                <p>Improve your problem-solving and mathematical skills.</p>
+                <a href="#resources">Explore subject</a>
             </div>
-        </section>
-    </main>
 
+            <!-- Science -->
+            <div class="subject-card">
+                <div class="subject-icon">
+                    <img src="images/science.png" alt="Science icon">
+                </div>
+
+                <h3>Science</h3>
+                <p>Explore scientific ideas and understand the world.</p>
+                <a href="#resources">Explore subject</a>
+            </div>
+
+            <!-- English -->
+            <div class="subject-card">
+                <div class="subject-icon">
+                    <img src="images/english.png" alt="English icon">
+                </div>
+
+                <h3>English</h3>
+                <p>Develop your communication and language skills.</p>
+                <a href="#resources">Explore subject</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section class="resources section" id="resources">
+
+        <div class="section-heading">
+            <h2>Learning Resources</h2>
+            <p>Find useful materials to support your studies.</p>
+        </div>
+
+        <div class="resource-container">
+
+            <!-- Study Notes -->
+            <div class="resource-card">
+                <div class="resource-symbol">
+                    <img src="images/resource.png" alt="Study notes icon">
+                </div>
+
+                <h3>Study Notes</h3>
+                <p>Read helpful notes and study materials.</p>
+            </div>
+
+            <!-- Video Lessons -->
+            <div class="resource-card">
+                <div class="resource-symbol">
+                    <img src="images/video.png" alt="Video lessons icon">
+                </div>
+
+                <h3>Video Lessons</h3>
+                <p>Learn through educational video lessons.</p>
+            </div>
+
+            <!-- Practice Questions -->
+            <div class="resource-card">
+                <div class="resource-symbol">
+                    <img src="images/questions.png" alt="Practice questions icon">
+                </div>
+
+                <h3>Practice Questions</h3>
+                <p>Test your knowledge with practice questions.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+
+        <div class="about-content">
+            <h2>About LearnSpace</h2>
+            <p>
+                LearnSpace is a learning platform designed to help
+                students explore different subjects and access useful
+                educational resources in one place.
+            </p>
+        </div>
+
+        <!-- About Image -->
+        <div class="about-image">
+            <img src="images/learning.png" alt="Learning illustration">
+        </div>
+
+    </section>
+
+    <!-- Footer -->
     <footer>
-        <a class="logo" href="#home">Learn<span>Space</span></a>
-        <p>© <span id="year"></span> LearnSpace. Keep learning, keep growing.</p>
+        <div class="footer-content">
+
+            <!-- Website Logo -->
+            <a href="#" class="logo">Learn<span>Space</span></a>
+
+            <p>Learn today, grow tomorrow.</p>
+            <p>&copy; <span id="year"></span> LearnSpace. All rights reserved.</p>
+
+        </div>
     </footer>
 
-    <script src="script.js"></script>
+    <script src="hlo.js"></script>
 </body>
 </html>

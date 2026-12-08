@@ -1,19 +1,36 @@
-// Show or hide the navigation links on small screens.
+
+// Mobile Navigation Menu
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
 
+// Open and close the menu
 menuToggle.addEventListener("click", function () {
-    navLinks.classList.toggle("show");
+    navLinks.classList.toggle("active");
+
+    if (navLinks.classList.contains("active")) {
+        menuToggle.textContent = "Close";
+    } else {
+        menuToggle.textContent = "Menu";
+    }
 });
 
-// Close the mobile menu after a navigation link is clicked.
-const navigationItems = navLinks.querySelectorAll("a");
+// Close menu after clicking a navigation link
+const navItems = document.querySelectorAll(".nav-links a");
 
-navigationItems.forEach(function (item) {
+navItems.forEach(function (item) {
     item.addEventListener("click", function () {
-        navLinks.classList.remove("show");
+        navLinks.classList.remove("active");
+        menuToggle.textContent = "Menu";
     });
 });
 
-// Automatically display the current year in the footer.
+// Close menu using Escape key
+document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") {
+        navLinks.classList.remove("active");
+        menuToggle.textContent = "Menu";
+    }
+});
+
+// Automatically update footer year
 document.getElementById("year").textContent = new Date().getFullYear();
